@@ -1,7 +1,7 @@
 # Fair Chance Local
 
 A small static, mobile-first website: plain, sourced guides to finding work in Northwest Arkansas with a record, a GED, and no car.
-"A Donaldson Creative Works site." Owner: Jason Donaldson. No address, phone, or email is published; every contact spot has a `CONTACT-PLACEHOLDER` comment.
+"A Donaldson Creative Works site." Owner: Jason Donaldson. Public contact: doncreative8888@gmail.com. Do not publish a home address, phone, or personal email.
 
 Plain HTML + CSS. No build step, no frameworks, no external fonts, no trackers. One tiny script registers the offline service worker.
 It is also an installable web app (PWA): people can add it to their phone's home screen.
@@ -46,7 +46,7 @@ The header and footer are copied into each page (static, no JavaScript). To chan
 
 ## Before the first publish
 1. Replace or remove every affiliate placeholder (`python3 tools/check_site.py` lists them).
-2. Add a real public contact method in place of each `CONTACT-PLACEHOLDER` (not a home address, personal phone, or personal email).
+2. Public contact is doncreative8888@gmail.com (mailto links on About, disclosure, privacy, and in the footer). Do not replace it with a home address, personal phone, or personal email.
 3. `python3 tools/set_site_url.py https://USERNAME.github.io/fair-chance-local` (the real site URL, no trailing slash), which fixes `sitemap.xml` and `robots.txt`.
 4. Re-read `about.html` and approve the wording about Jason.
 5. Publish (see Hosting).
