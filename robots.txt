@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jasonsrogersrecoverykitchen-netizen.github.io/fair-chance-local/sitemap.xml
