@@ -1,7 +1,14 @@
 # Affiliate placeholders
 
-No real affiliate IDs exist yet. Every placeholder below is an `<a href="#AFFILIATE-...">` in the page, with an HTML comment beside it.
-**Do not publish the site until each one is either replaced with a real approved link or removed.**
+Every placeholder below is an `<a href="#AFFILIATE-...">` in the page, with an HTML comment beside it. The six original placeholder slots are still unfilled (see Status).
+
+## Status (updated December 7, 2026)
+- **Filled: Alison** (affiliate id 62081742). New "Free online courses from Alison" section on `guides/resume-ged-and-record.html` with 6 real Alison links (catalog, resume/cover letter, interview skills, customer service, food safety, forklift operator training), all `rel="sponsored noopener"`. Alison had no placeholder slot; it was added as a new section. `guides/warehouse-food-retail-second-chance.html` has one internal link to that section.
+- **Pending: slots 5 and 6 (MyPerfectResume, FlexJobs, via Impact).** Impact declined the site; Zety and LiveCareer (via Trace) are also pending. Leave these placeholders as they are.
+- **Pending: Resumeble via Awin.** Awin publisher application submitted, awaiting approval. No slot on the site yet.
+- **Pending: slots 1-4 (Amazon Associates).** Apply after the custom domain on December 21, 2026.
+- **Not affiliate: Jason's own Gumroad products** in the "From Fair Chance Local's creator" block on `index.html` and `guides/resume-ged-and-record.html` (Second-Chance Work, $14.99; The 2027 Fresh Start Planner, $18.99+). Labeled as his own products.
+
 Run `python3 tools/check_site.py` to list any that remain.
 
 | # | Placeholder href | Page | Program | Notes |
